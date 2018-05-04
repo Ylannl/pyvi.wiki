@@ -1,13 +1,14 @@
 Make sure you have the latest python 3 from python.org
 Make sure you have git installed and included in your PATH variable
 
-Install these with pip from https://www.lfd.uci.edu/%7Egohlke/pythonlibs/#cgal-bindings
+Install these with pip from https://www.lfd.uci.edu/%7Egohlke/pythonlibs/
 ```
 numpy
 python-igraph
 scipy
 scikit-learn
 ```
+(download the .whl file, navigate to the file in cmd/powershell and run `pip install .\<filename.whl>` )
 
 then install pyqt5
 ```
