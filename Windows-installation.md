@@ -19,6 +19,7 @@ install skel3d
 git clone https://github.com/Ylannl/skel3d.git
 cd skel3d
 python setup.py develop
+```
 
 install custom pyqtgraph
 ```
